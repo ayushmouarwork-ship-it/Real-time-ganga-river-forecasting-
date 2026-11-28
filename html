@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GangaWatch | AI River Intelligence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="brand">
+<div class="brand-icon">🌊</div>
+<div>
+<h2>GangaWatch</h2>
+<span>RIVER INTELLIGENCE</span>
+</div>
+</div>
+
+<div class="menu-label">MAIN MENU</div>
+
+<nav>
+<a class="nav-link active" href="#dashboard">▦ Dashboard</a>
+<a class="nav-link" href="#monitoring">◉ River Monitoring</a>
+<a class="nav-link" href="#forecast">⌁ AI Forecasting</a>
+<a class="nav-link" href="#analysis">▥ Water Analysis</a>
+<a class="nav-link" href="#alerts">♧ Pollution Alerts</a>
+<a class="nav-link" href="#reports">▤ Reports</a>
+</nav>
+
+<div class="sidebar-bottom">
+
+<div class="system-card">
+<div class="online-dot"></div>
+<div>
+<strong>System Operational</strong>
+<p>Monitoring services active</p>
+</div>
+</div>
+
+<div class="profile">
+<div class="avatar">GW</div>
+<div>
+<strong>Administrator</strong>
+<p>System Manager</p>
+</div>
+</div>
+
+</div>
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+<p class="breadcrumb">Workspace / Dashboard</p>
+<h1>River Intelligence Dashboard</h1>
+</div>
+
+<div class="top-actions">
+
+<div class="live-status">
+<span class="online-dot"></span>
+LIVE MONITORING
+</div>
+
+<div class="date-box" id="currentDate">Loading...</div>
+
+<div class="user-avatar">GW</div>
+
+</div>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="dashboard">
+
+<div class="hero-content">
+
+<div class="hero-tag">
+✦ AI POWERED ENVIRONMENTAL INTELLIGENCE
+</div>
+
+<h2>
+Protecting the Ganga.<br>
+<span>Predicting Tomorrow.</span>
+</h2>
+
+<p>
+An intelligent river monitoring platform combining water quality
+analytics, predictive intelligence and environmental insights.
+</p>
+
+<div class="hero-buttons">
+<a href="#monitoring" class="primary-btn">Explore Monitoring →</a>
+<a href="#forecast" class="secondary-btn">View AI Forecast</a>
+</div>
+
+</div>
+
+<div class="hero-visual">
+
+<div class="water-circle">
+<div class="water-inner">🌊</div>
+</div>
+
+<div class="floating-stat stat-one">
+<span>WQI STATUS</span>
+<strong>Good</strong>
+</div>
+
+<div class="floating-stat stat-two">
+<span>MONITORING</span>
+<strong>Active</strong>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- KPI CARDS -->
+
+<section class="stats-grid">
+
+<!-- WQI -->
+
+<div class="stat-card">
+
+<div class="stat-top">
+<span>Water Quality Index</span>
+<div class="stat-icon blue">◈</div>
+</div>
+
+<h2 id="wqi">78.5</h2>
+
+<p class="good-text">● Illustrative quality score</p>
+
+<div class="stat-footer">
+Overall water quality indicator
+</div>
+
+</div>
+
+
+<!-- DISSOLVED OXYGEN -->
+
+<div class="stat-card">
+
+<div class="stat-top">
+<span>Dissolved Oxygen</span>
+<div class="stat-icon cyan">◉</div>
+</div>
+
+<h2>
+<span id="doValue">6.8</span>
+<small>mg/L</small>
+</h2>
+
+<p class="good-text">● Sample reading</p>
+
+<div class="stat-footer">
+Dissolved oxygen level
+</div>
+
+</div>
+
+
+<!-- PH LEVEL -->
+
+<div class="stat-card">
+
+<div class="stat-top">
+<span>Average pH Level</span>
+<div class="stat-icon purple">◌</div>
+</div>
+
+<h2>
+<span id="phValue">7.4</span>
+</h2>
+
+<p class="good-text">● Sample reading</p>
+
+<div class="stat-footer">
+Acidity and alkalinity indicator
+</div>
+
+</div>
+
+
+<!-- BOD -->
+
+<div class="stat-card">
+
+<div class="stat-top">
+<span>BOD Level</span>
+<div class="stat-icon blue">◈</div>
+</div>
+
+<h2>
+<span id="bodValue">2.5</span>
+<small>mg/L</small>
+</h2>
+
+<p class="good-text">● Sample reading</p>
+
+<div class="stat-footer">
+Biochemical Oxygen Demand
+</div>
+
+</div>
+
+
+<!-- TURBIDITY -->
+
+<div class="stat-card">
+
+<div class="stat-top">
+<span>Turbidity</span>
+<div class="stat-icon cyan">◉</div>
+</div>
+
+<h2>
+<span id="turbidityValue">5.5</span>
+<small>NTU</small>
+</h2>
+
+<p class="good-text">● Sample reading</p>
+
+<div class="stat-footer">
+Water clarity indicator
+</div>
+
+</div>
+
+
+<!-- ACTIVE STATIONS -->
+
+<div class="stat-card">
+
+<div class="stat-top">
+<span>Active Stations</span>
+<div class="stat-icon green">⌖</div>
+</div>
+
+<h2>06</h2>
+
+<p class="good-text">● Configured locations</p>
+
+<div class="stat-footer">
+Monitoring locations in the demo
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CHART SECTION -->
+
+<section class="content-grid" id="forecast">
+
+<div class="panel chart-panel">
+
+<div class="panel-header">
+
+<div>
+<span class="section-label">PREDICTIVE ANALYTICS</span>
+<h3>Water Quality Forecast</h3>
+<p>Illustrative dissolved oxygen trend</p>
+</div>
+
+<select id="parameterSelect">
+    <option value="wqi">Water Quality Index (WQI)</option>
+    <option value="do">Dissolved Oxygen</option>
+    <option value="ph">pH Level</option>
+    <option value="bod">BOD</option>
+    <option value="turbidity">Turbidity</option>
+</select>
+
+</div>
+
+<div class="chart-container">
+<canvas id="forecastChart"></canvas>
+</div>
+
+<div class="chart-legend">
+<span>● Historical readings</span>
+<span>● Predicted readings</span>
+</div>
+
+</div>
+
+
+<!-- RISK PANEL -->
+
+<div class="panel risk-panel" id="alerts">
+
+<div class="panel-header">
+
+<div>
+<span class="section-label">ENVIRONMENTAL INTELLIGENCE</span>
+<h3>Pollution Risk Overview</h3>
+</div>
+
+</div>
+
+<div class="risk-circle">
+
+<div class="risk-circle-inner">
+<strong>LOW</strong>
+<span>Demo assessment</span>
+</div>
+
+</div>
+
+<div class="risk-description">
+<h4>Monitoring Overview</h4>
+<p>
+Sample dashboard status. Actual pollution classification
+will be generated from validated readings.
+</p>
+</div>
+
+<div class="risk-item">
+<span>Water Quality</span>
+<strong class="good-text">Demo</strong>
+</div>
+
+<div class="risk-item">
+<span>Forecast Engine</span>
+<strong>Pending integration</strong>
+</div>
+
+<div class="risk-item">
+<span>Alert System</span>
+<strong>Ready for integration</strong>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MONITORING STATIONS -->
+
+<section class="panel stations-panel" id="monitoring">
+
+<div class="panel-header">
+
+<div>
+<span class="section-label">GEOGRAPHICAL MONITORING</span>
+<h3>Ganga River Monitoring Stations</h3>
+<p>Explore configured monitoring locations</p>
+</div>
+
+<button class="outline-btn" id="refreshBtn">
+↻ Refresh
+</button>
+
+</div>
+
+
+<div class="stations-grid">
+
+<div class="station">
+<div class="station-location">📍</div>
+<div>
+<h4>Haridwar</h4>
+<p>Uttarakhand</p>
+</div>
+<span class="station-status">DEMO</span>
+</div>
+
+<div class="station">
+<div class="station-location">📍</div>
+<div>
+<h4>Rishikesh</h4>
+<p>Uttarakhand</p>
+</div>
+<span class="station-status">DEMO</span>
+</div>
+
+<div class="station">
+<div class="station-location">📍</div>
+<div>
+<h4>Kanpur</h4>
+<p>Uttar Pradesh</p>
+</div>
+<span class="station-status">DEMO</span>
+</div>
+
+<div class="station">
+<div class="station-location">📍</div>
+<div>
+<h4>Prayagraj</h4>
+<p>Uttar Pradesh</p>
+</div>
+<span class="station-status">DEMO</span>
+</div>
+
+<div class="station">
+<div class="station-location">📍</div>
+<div>
+<h4>Varanasi</h4>
+<p>Uttar Pradesh</p>
+</div>
+<span class="station-status">DEMO</span>
+</div>
+
+<div class="station">
+<div class="station-location">📍</div>
+<div>
+<h4>Patna</h4>
+<p>Bihar</p>
+</div>
+<span class="station-status">DEMO</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RECENT ACTIVITY -->
+
+<section class="panel alerts-panel">
+
+<div class="panel-header">
+
+<div>
+<span class="section-label">SYSTEM NOTIFICATIONS</span>
+<h3>Recent Activity</h3>
+</div>
+
+</div>
+
+<div class="activity">
+
+<div class="activity-icon">✓</div>
+
+<div>
+<strong>Monitoring dashboard initialized</strong>
+<p>Frontend interface successfully loaded.</p>
+</div>
+
+<time>NOW</time>
+
+</div>
+
+<div class="activity">
+
+<div class="activity-icon">⌁</div>
+
+<div>
+<strong>Forecasting module</strong>
+<p>Waiting for Java ML model integration.</p>
+</div>
+
+<time>NOW</time>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 GangaWatch | AI-Based River Intelligence Platform</p>
+<span>Built for Environmental Monitoring & Research</span>
+</footer>
+
+</main>
+
+</div>
+
+
+<!-- SOCKET.IO -->
+
+<script src="/socket.io/socket.io.js"></script>
+
+<!-- CUSTOM JAVASCRIPT -->
+
+<script src="css/js/script.js"></script>
+
+</body>
+</html>
